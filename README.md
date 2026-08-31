@@ -67,8 +67,7 @@ Personal developer portfolio showcasing my skills, projects, certifications and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akash2025it-gif&show_icons=true&hide_border=true&theme=tokyonight" height="170"/>
-
+<img src="https://streak-stats.demolab.com?user=akash2025it-gif&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
