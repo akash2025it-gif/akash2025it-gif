@@ -2,24 +2,17 @@
 
 # AKASH G
 
-### Software Engineer in Progress | B.Tech Information Technology | AI | Problem Solver
+### Software Engineer in Progress · B.Tech IT · AI/ML
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=AKASH%20G&fontSize=46&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=58&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=AKASH%20G&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK&descAlignY=58&descSize=14" width="100%"/>
 
-<a href="https://linkedin.com/in/akash-g-0223b438">
-<img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:akash2025it@gmail.com">
-<img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/akash2025it-gif">
-<img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+practical+software;C%2B%2B+%7C+DSA+%7C+AI%2FML+%7C+Full-Stack;Learn+%E2%86%92+Build+%E2%86%92+Improve"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/B.Tech%20IT-8.88%20CGPA-7c3aed?style=flat-square"/>
-<img src="https://img.shields.io/badge/Coimbatore%2C%20India-6366f1?style=flat-square"/>
+<a href="https://linkedin.com/in/akash-g-0223b438">LinkedIn</a> ·
+<a href="mailto:akash2025it@gmail.com">Email</a> ·
+<a href="https://github.com/akash2025it-gif">GitHub</a>
 
 </div>
 
@@ -27,110 +20,46 @@
 
 ## About
 
-B.Tech Information Technology student focused on **software engineering, problem solving, AI/ML, databases, and full-stack development**.
+B.Tech Information Technology student focused on **software engineering, DSA, AI/ML, and full-stack development**.
 
-I enjoy turning technical concepts into practical products — from **algorithms and data structures to web applications and AI-driven solutions**.
+I enjoy turning problems into practical software and continuously improving through **building, problem solving, and experimentation**.
 
-> **Think → Build → Test → Improve**
-
-**Open to:** Software Engineering Internships • AI/ML Projects • Full-Stack Development • Hackathons • Open Source
-
----
-
-## What I Build
-
-| Area | Focus |
-|---|---|
-| 🧠 **Problem Solving** | C++ • Data Structures & Algorithms |
-| 🤖 **AI / ML** | Artificial Intelligence • Machine Learning |
-| 🌐 **Full Stack** | Web Development • JavaScript |
-| 🗄️ **Data** | SQL • Relational Databases |
-| ☁️ **Cloud** | AWS • Azure |
-| 🚀 **Product Engineering** | Turning ideas into practical software |
+**Open to:** Internships · AI/ML · Software Engineering · Hackathons · Open Source
 
 ---
 
 ## Tech Stack
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,react,nodejs,mysql,mongodb,aws,azure,git,github,vscode,vercel" />
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,react,nodejs,mysql,mongodb,aws,azure,git,github,vscode,vercel&perline=8"/>
 
 ---
 
-## Engineering Radar
+## What I Build
 
-| Engineering Area | Current Focus |
-|---|---|
-| **C++** | 🟣 Building |
-| **DSA** | 🟣 Building |
-| **AI / ML** | 🔵 Exploring |
-| **Full-Stack** | 🔵 Exploring |
-| **SQL / RDBMS** | 🟢 Foundation |
-| **Cloud** | 🟢 Foundation |
+`C++ & DSA` · `AI/ML` · `Web Applications` · `SQL/RDBMS` · `Cloud`
 
 ---
 
-## Featured Project
+## Featured Projects
 
 <details>
-<summary><strong>Personal Portfolio Website</strong></summary>
+<summary><strong>Portfolio Website</strong></summary>
 
-<br/>
+Personal developer portfolio showcasing my skills, projects, certifications and achievements.
 
-A personal portfolio website created to showcase technical skills, certifications, achievements, and professional work.
+**Stack:** `HTML` `CSS` `JavaScript`
 
-### Engineering Focus
+**Live:** [Portfolio](https://sahayaa-one.vercel.app/)
 
-**Problem**  
-Create a centralized professional presence for presenting technical capabilities and achievements.
-
-**Solution**  
-Designed and developed a responsive portfolio using modern web technologies.
-
-**Stack**
-
-`HTML` `CSS` `JavaScript`
-
-**Impact**
-
-A dedicated developer profile for presenting skills, certifications, projects, and achievements.
-
-**Repository:**  
-[View on GitHub](https://github.com/akash2025it-gif)
+**Code:** [GitHub](https://github.com/akash2025it-gif)
 
 </details>
 
 ---
 
-## Achievements
+## Beyond Code
 
-| Recognition | Details |
-|---|---|
-| **State-Level Chess** | Represented State-level Chess Competitions on 3 occasions |
-| **District-Level Chess** | Selected continuously from 4th to 12th standard |
-| **Academic Performance** | B.Tech CGPA: **8.88 / 10** |
-
-### Chess → Engineering
-
-**Strategy • Pattern Recognition • Decision Making • Analytical Thinking**
-
----
-
-## Certifications
-
-**Google / Coursera**  
-Google AI
-
-**AWS / Coursera**  
-AWS Cloud Practitioner Essentials
-
-**Microsoft / Coursera**  
-Azure Fundamentals Essentials • Azure Machine Learning
-
-**IBM / Coursera**  
-RDBMS • Web Development
-
-**Infosys**  
-Responsive Web Development
+♟️ **Chess Player** — State-level representation ×3 · District-level selection from 4th–12th standard
 
 ---
 
@@ -138,39 +67,18 @@ Responsive Web Development
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akash2025it-gif&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&rank_icon=github"/>
+<img src="https://github-readme-stats.vercel.app/api?username=akash2025it-gif&show_icons=true&hide_border=true&theme=tokyonight" height="165"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash2025it-gif&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=akash2025it-gif&hide_border=true&background=0D1117&ring=8B5CF6&fire=6366F1&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img src="https://streak-stats.demolab.com?user=akash2025it-gif&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
 ---
 
-## Currently Building
+## Currently
 
 ```yaml
-Learning:
-  - C++
-  - Data Structures & Algorithms
-  - Python
-  - AI / Machine Learning
-  - SQL & Databases
-
-Building:
-  - Practical software projects
-  - Full-stack applications
-  - AI-enabled products
-
-Exploring:
-  - Cloud Engineering
-  - Product Engineering
-  - Open Source
-
-Open To:
-  - Software Engineering Internships
-  - AI/ML Opportunities
-  - Hackathons
+Learning: C++ · DSA · Python · AI/ML · SQL
+Building: Software & AI projects
+Exploring: Full-Stack · Cloud · Open Source
+Looking_for: Software Engineering Internships
