@@ -2,7 +2,7 @@
 
 # AKASH G
 
-### Software Engineer in Progress | B.Tech Information Technology | AI/ML
+### Software Engineer in Progress | B.Tech Information Technology | AI | Problem Solver
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=AKASH%20G&fontSize=46&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=58&descSize=15" width="100%"/>
 
