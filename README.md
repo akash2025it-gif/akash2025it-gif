@@ -63,12 +63,6 @@ Personal developer portfolio showcasing my skills, projects, certifications and 
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=akash2025it-gif&theme=tokyonight&hide_border=true" height="165"/>
-
 </div>
 
 ---
